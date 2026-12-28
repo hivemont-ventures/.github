@@ -1,6 +1,10 @@
-<p align="left">
-  <a href="https://hivemont.in"><img src="https://hivemont.in/images/hivemont-logo.png" alt="Hivemont" height="56"></a>
-</p>
+<a href="https://hivemont.in">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./hivemont-logo-light-text.png">
+    <source media="(prefers-color-scheme: light)" srcset="./hivemont-logo-dark-text.png">
+    <img src="./hivemont-logo-dark-text.png" alt="Hivemont" height="44">
+  </picture>
+</a>
 
 # Hivemont
 
